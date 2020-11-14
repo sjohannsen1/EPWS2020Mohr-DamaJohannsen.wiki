@@ -1,1 +1,1 @@
-Welcome to the EPWS2020Mohr-DamaJohannsen wiki!
+Projektabschnitt | Deliverable | Zeitplanung | benötigte Zeit | bearbeitet von 
