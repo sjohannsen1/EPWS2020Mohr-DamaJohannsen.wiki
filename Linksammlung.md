@@ -31,6 +31,13 @@ Konzerne haben zu viel Macht und setzen sich zu wenig für Nachhaltigkeit ein<br
 https://www.foodwatch.org/de/mediathek/buchempfehlungen/die-diktatur-der-konzerne/<br>
 https://www.foodwatch.org/de/informieren/politik-lobby/<br>
 https://www.foodwatch.org/de/informieren/lebensmittelpolitik/<br>
+<p>
+### Studien 
+https://i.utopia.de/sales/utopia-siegel-studie-lost-in-label-2019.pdf <br>
+https://www.lebensmittelklarheit.de/sites/default/files/zusammenfassender_ergebnisbericht_studie_zutaten_auf_lebensmittelverpackungen.pdf <br>
+https://www.oxfam.de/system/files/studie_behind_the_brands_260213.pdf <br>
+
+### Informationen
 
 
 
