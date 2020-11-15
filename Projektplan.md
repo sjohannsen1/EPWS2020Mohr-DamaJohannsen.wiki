@@ -1,3 +1,13 @@
-Projektabschnitt | Deliverable | Zeitplanung | benötigte Zeit | bearbeitet von 
-Deliverables:
-Fishbonediagramm, Domänenmodell(iteriert), Glossar(ubiquitous language), Zielhierarchie, Projektplan, Alleinstellungsmerkmale, erste Risiken, Spezifikation des ersten technischen/architekturellen Proof-of-Concepts (PoC), Konkurrenzanalyse
+|Projektabschnitt | Deliverable | Zeitplanung | benötigte Zeit | bearbeitet von 
+|-----------------|-------------|-------------|----------------|----------------
+|Audit 1          |Fishbonediagramm 
+|                 | Iteriertes Domänenmodell
+|                 | Marktrecherche
+|                 | Glossar
+|                 | Zielhierarchie
+|                 | Projektplan
+|                 | Alleinstellungsmerkmale
+|                 | erste Risiken
+|                 | Spezifikation des ersten technischen/architekturellen Proof-of-Concepts
+|Audit 2  
+
