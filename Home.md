@@ -1,1 +1,1 @@
-Welcome to the EPWS2020Mohr-DamaJohannsen wiki!
+[Projektplan](https://github.com/SophiaJ1/EPWS2020Mohr-DamaJohannsen/wiki/Projektplan)
