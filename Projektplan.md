@@ -1,4 +1,4 @@
-|Projektabschnitt | Deliverable | Zeitplanung | benötigte Zeit | bearbeitet von 
+|Projektabschnitt | Deliverable/Thema | Zeitplanung | benötigte Zeit | bearbeitet von 
 |-----------------|-------------|-------------|----------------|----------------
 |Audit 1          |Fishbonediagramm 
 |                 | Iteriertes Domänenmodell
