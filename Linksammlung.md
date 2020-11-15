@@ -5,7 +5,7 @@
 
 <p>
 ## Probleme<br>
-Greenwashing<br>
+### Greenwashing<br>
 https://www.duh.de/themen/verbraucher/verbrauchertaeuschung/greenwashing/ <br>
 https://www.quarks.de/umwelt/klimawandel/darum-ist-greenwashing-ein-problem/ <br>
 
@@ -21,7 +21,7 @@ https://www.foodwatch.org/de/informieren/kennzeichnung-siegel/<br>
 https://www.bund.net/massentierhaltung/haltungskennzeichnung/bio-siegel/ <br>
 https://www.nabu.de/umwelt-und-ressourcen/oekologisch-leben/essen-und-trinken/bio-fair-regional/labels/16627.html <br>
 <p>
-Irreführende Kennzeichnungspflicht<p>
+### Irreführende Kennzeichnungspflicht<p>
 https://www.foodwatch.org/de/informieren/versteckte-tiere/<br>
 https://www.lebensmittelklarheit.de/themenschwerpunkte/regionalitaet-und-herkunft<br>
 https://www.lebensmittelverband.de/de/lebensmittel/kennzeichnung/irrefuehrung-und-taeuschung <br>
@@ -32,7 +32,7 @@ https://www.foodwatch.org/de/mediathek/buchempfehlungen/die-diktatur-der-konzern
 https://www.foodwatch.org/de/informieren/politik-lobby/<br>
 https://www.foodwatch.org/de/informieren/lebensmittelpolitik/<br>
 <p>
-### Studien 
+### Studien <br>
 https://i.utopia.de/sales/utopia-siegel-studie-lost-in-label-2019.pdf <br>
 https://www.lebensmittelklarheit.de/sites/default/files/zusammenfassender_ergebnisbericht_studie_zutaten_auf_lebensmittelverpackungen.pdf <br>
 https://www.oxfam.de/system/files/studie_behind_the_brands_260213.pdf <br>
