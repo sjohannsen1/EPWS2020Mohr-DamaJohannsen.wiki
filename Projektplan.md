@@ -1,13 +1,13 @@
-|Projektabschnitt | Deliverable/Thema | Zeitplanung | benötigte Zeit | bearbeitet von 
+|Projektabschnitt | Deliverable/Thema | Deadline | benötigte Zeit | bearbeitet von 
 |-----------------|-------------|-------------|----------------|----------------
-|Audit 1          |Fishbonediagramm 
-|                 | Iteriertes Domänenmodell
-|                 | Marktrecherche
-|                 | Glossar
-|                 | Zielhierarchie
-|                 | Projektplan
-|                 | Alleinstellungsmerkmale
-|                 | erste Risiken
-|                 | Spezifikation des ersten technischen/architekturellen Proof-of-Concepts
+|Audit 1          |Fishbonediagramm | 23.11
+|                 | Iteriertes Domänenmodell | 23.11
+|                 | Marktrecherche | 23.11
+|                 | Glossar | 30.11
+|                 | Zielhierarchie | 23.11
+|                 | Projektplan | 30.11
+|                 | Alleinstellungsmerkmale |30.11
+|                 | erste Risiken|39.11
+|                 | Spezifikation des ersten technischen/architekturellen Proof-of-Concepts|30.11
 |Audit 2  
 
