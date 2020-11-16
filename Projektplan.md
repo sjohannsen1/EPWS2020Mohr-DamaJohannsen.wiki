@@ -7,7 +7,7 @@
 |                 | Zielhierarchie | 23.11
 |                 | Projektplan | 30.11
 |                 | Alleinstellungsmerkmale |30.11
-|                 | erste Risiken|39.11
+|                 | erste Risiken|30.11
 |                 | Spezifikation des ersten technischen/architekturellen Proof-of-Concepts|30.11
 |Audit 2  
 
