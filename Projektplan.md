@@ -8,6 +8,6 @@
 |                 | Projektplan | 30.11
 |                 | Alleinstellungsmerkmale |30.11 || Markus
 |                 | erste Risiken|30.11 || Sophia 
-|                 | Spezifikation des ersten technischen/architekturellen Proof-of-Concepts|30.11
+|                 | Spezifikation des ersten technischen/architekturellen Proof-of-Concepts|30.11 || Markus
 |Audit 2  
 
