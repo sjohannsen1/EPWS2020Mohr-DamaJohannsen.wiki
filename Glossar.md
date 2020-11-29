@@ -1,7 +1,7 @@
 ### Nachhaltigkeit 
 Zusammengesetzt aus drei Aspekten: 
-* Ökologisch: Ressourcen sollen nur in dem Ausmaß konsumiert werden, wie die Regeneration der Natur es erlaubt. Dadurch soll Artenvielfalt mit natürlichen Lebensgrundlagen für Folgegenerationen gewahrt werden. 
-_Beispiel: Schutz von Insekten.
+* Ökologisch: Ressourcen sollen nur in dem Ausmaß konsumiert werden, wie die Regeneration der Natur es erlaubt. Dadurch soll Artenvielfalt mit natürlichen Lebensgrundlagen für Folgegenerationen gewahrt werden. <br> 
+_Beispiel: Schutz von Insekten._
 * Ökonomische: Leistungsfähige Wirtschaft welche Folgegenerationen keine Probleme hinterlässt soll gewährleistet werden. <br>
 _Beispiel: Hilfszahlungen für Unternehmen, welche durch Pandemieeinschränkende Maßnahmen schließen mussten_
 * Soziale: Chancengleichheit soll gewährleistet werden. Dies bezieht sich auf Zugang zu Bildung, Wohlstand und Kultur. <br>
@@ -16,13 +16,14 @@ Da Ökonomische und Soziale Nachhaltigkeit stark von Ökologischer Nachhaltigkei
 ### Greenwashing
 "bezeichnet den Versuch von Unternehmen, durch Marketing- und PR-Maßnahmen ein „grünes Image“ zu erlangen, ohne allerdings entsprechende Maßnahmen im Rahmen der Wertschöpfung zu implementieren. Bezog sich der Begriff ursprünglich auf eine suggerierte Umweltfreundlichkeit, findet dieser mittlerweile auch für suggerierte Unternehmensverantwortung Verwendung."(Lin-Hi, 2018) <p>
 Mögliche Dimensionen des Greenwashings: <br>
-* Irreführende Aufdrucke auf Packungen. 
-_Beispiel: Bilder die Nachhaltigkeit suggerieren werden abgebildet, haben allerdings nichts mit dem Produkt zutun. _
+* Irreführende Aufdrucke auf Packungen. <br>
+_Beispiel: Bilder die Nachhaltigkeit suggerieren werden abgebildet, haben allerdings nichts mit dem Produkt zutun._
 * Selbst erfundene Siegel und Zertifikate welche seriös wirken.
 * Werbung mit Begriffen welche nicht rechtlich bindend definiert sind.<br> 
 _Beispiel: "regional", "klimafreundlich"_
-* Werbung mit Merkmalen, die zwar auf das Produkt zutreffen, häufig aber nur in kleinen Teilen ausgeprägt sind. Beispiel: Kleidungsgeschäft, welches mit Bio-Baumwolle wirbt, obwohl nur ein kleiner Anteil des Sortiments daraus hergestellt ist. 
-* Werbung mit Selbstverständlichkeiten. Hervorhebung von Merkmalen, welche sich als Nachhaltig lesen, deren Ausprägung allerdings gesetzlich vorgeschrieben ist oder für das Produkt selbstverständlich sind. <br>
+* Werbung mit Merkmalen, die zwar auf das Produkt zutreffen, häufig aber nur in kleinen Teilen ausgeprägt sind. <br>
+ _Beispiel: Kleidungsgeschäft, welches mit Bio-Baumwolle wirbt, obwohl nur ein kleiner Anteil des Sortiments daraus hergestellt ist._ 
+* Werbung mit Selbstverständlichkeiten. Hervorhebung von Merkmalen, welche sich als nachhaltig lesen, deren Ausprägung allerdings gesetzlich vorgeschrieben ist oder für das Produkt selbstverständlich sind. <br>
 _Beispiel: Sprühdosen, welche als „FCKW-frei“ beworben werden, obwohl dieser Treibstoff seit 1991 gesetzlich verboten ist._ 
 * Werbung dass sich Firma für Nachhaltigkeit einsetzt, ein anderer Teil der Firma allerdings Lobbyismus gegen Regulationen, welche Nachhaltigkeit gewährleisten würden, betreibt. Ein weitere Ausprägung dessen wäre, das das Kerngeschäft der Firma auf eben diesen "bekämpften" Praktiken basiert.<br> _Beispiel: Humanitärer Einsatz von Nestlé_ 
 <p>
@@ -39,8 +40,8 @@ _Beispiel: Global Climate Coalition, eine ehemalige Lobbyorganisation mit Mitgli
 
 ### Astroturfing 
 _(vom engl. Begriff für Kunstrasen, Anspielung auf künstliche Graswurzelbewegungen)_  
-Lobbyismus-Strategie, bei welcher Bürgerinitiativen (auch Graswurzelbewegungen genannt) künstlich nachgeahmt werden um zu verschleiern, dass tatsächlich Unternehmen oder Lobbyorganisationen diese Kontrollieren. Dadurch wird suggeriert, das die Interessen die vertreten werden im Sinne des konsumierenden sind. 
-
+Lobbyismus-Strategie, bei welcher Bürgerinitiativen (auch Graswurzelbewegungen genannt) künstlich nachgeahmt werden um zu verschleiern, dass tatsächlich Unternehmen oder Lobbyorganisationen diese Kontrollieren. Dadurch wird suggeriert, das die Interessen die vertreten werden im Sinne des konsumierenden sind. <br>
+(vgl.  Merriam-Webster, 2020)
 
 ***
 
@@ -55,6 +56,8 @@ Soll zertifizieren, dass bei der Produktion des Produkts auf Nachhaltigkeit geac
 
 Es existieren weitere Siegel, deren Produkte "Bio" suggerieren, aber nicht als solche bezeichnet werden. Diese sind häufig eine Art an Greenwashing.
 
+(vgl.BUND, 2020)
+
 ***
 
 ### Quellen: 
@@ -62,4 +65,6 @@ Prof. Dr. Lin-Hi, Nick. "Greenwashing" im Gabler Wirtschaftslexikon erschienen 2
 Witzel, Annika. 2019. “Darum ist Greenwashing ein Problem.” Quarks. https://www.quarks.de/umwelt/klimawandel/darum-ist-greenwashing-ein-problem/. <br>
 Schulz, Sven Christian. 2020 "Drei Säulen der Nachhaltigkeit: Ökologie, Wirtschaft und Soziales" Utopia. https://utopia.de/ratgeber/drei-saeulen-der-nachhaltigkeit-modell/ <br>
 Dr. rer. pol. Schöbel, Enrico. "Lobbyismus" im Gabler Wirtschaftslexikon erschienen 2018 im Springer Verlag. https://wirtschaftslexikon.gabler.de/definition/lobbyismus-38186/version-261612 <br>
-Beder, Sharon. 'The decline of the Global Climate Coalition', Engineers Australia, Nov 2000, s. 41.
+Beder, Sharon. 'The decline of the Global Climate Coalition', Engineers Australia, Nov 2000, s. 41.<br>
+Merriam-Webster. „Astroturfing“, https://www.merriam-webster.com/dictionary/astroturfing <br>
+BUND. „Bio Siegel“, https://www.bund.net/massentierhaltung/haltungskennzeichnung/bio-siegel/
