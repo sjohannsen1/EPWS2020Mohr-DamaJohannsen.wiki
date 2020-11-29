@@ -30,15 +30,15 @@ _Beispiel: Sprühdosen, welche als „FCKW-frei“ beworben werden, obwohl diese
 ***
 
 
-Nachhaltigkeitszertifikat
-
+### Nachhaltigkeitszertifikat
+Soll zertifizieren, dass bei der Produktion des Produkts auf Nachhaltigkeit geachtet wurde. Welchen Bereich der Nachhaltigkeit das Zertifikat abdeckt ist unterschiedlich. Es gibt sehr viele verschiedene Arten dieser Zertifizierungen welche sich auch in den Voraussetzungen und der Strenge mit welcher dieser Überprüft werden unterscheiden. Diese Zertifizierungen werden von Staaten, unabhängigen Organisationen oder auch Firmen selber vergeben.
 
 ***
 
+### Biosiegel
+"Bio" und "Öko" sind seit 1993 rechtlich Geschütze Begriffe, wenn ein Produkt diesen trägt muss es mindestens den Anforderungen der EG-Öko-Verordnung genügen. Dies bedeutet, dass chemisch-synthetische Pflanzenschutz- und Düngemittel und Gentechnik nicht eingesetzt werden dürfen. Außerdem wird eine tiergerechte Haltung mit Auslaufmöglichkeit, mehr Platz als bei konventioneller Haltung und Zugang zu Tageslicht vorgeschrieben. Bei verarbeiteten Produkte müssen 95% der Zutaten diesem Standard entsprechen und es dürfen nur geringfügig Zusatzstoffe verwendet werden. Betriebe die solche Produkte herstellen, werden jährlich kontrolliert. Dies stellt sich bei Produkten aus nicht EU-Ländern häufig als schwierig dar. Da diese Mindestanforderungen häufig kritisiert werden, existieren Siegel mit strengeren Voraussetzungen. <br>
 
-Biosiegel
-
-
+Es existieren weitere Siegel, deren Produkte Bio suggerieren, aber nicht als solche bezeichnet werden. Diese sind häufig eine Art an Greenwashing.
 
 ***
 
