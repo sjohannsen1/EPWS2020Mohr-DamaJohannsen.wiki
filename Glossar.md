@@ -1,10 +1,31 @@
-Nachhaltigkeit 
-
+### Nachhaltigkeit 
+Zusammengesetzt aus drei Aspekten: 
+* Ökologisch: Ressourcen sollen nur in dem Ausmaß konsumiert werden, wie die Regeneration der Natur es erlaubt. Dadurch soll Artenvielfalt mit natürlichen Lebensgrundlagen für Folgegenerationen gewahrt werden. 
+_Beispiel: Schutz von Insekten.
+* Ökonomische: Leistungsfähige Wirtschaft welche Folgegenerationen keine Probleme hinterlässt soll gewährleistet werden. <br>
+_Beispiel: Hilfszahlungen für Unternehmen, welche durch Pandemieeinschränkende Maßnahmen schließen mussten_
+* Soziale: Chancengleichheit soll gewährleistet werden. Dies bezieht sich auf Zugang zu Bildung, Wohlstand und Kultur. <br>
+_Beispiel: Eliminierung moderner Sklaverei, Gewährleistung des Rechts auf körperliche Unversehrtheit_ 
+<p>
+Da Ökonomische und Soziale Nachhaltigkeit stark von Ökologischer Nachhaltigkeit beeinflusst werden, steht diese im Vordergrund. Beispielsweise hat die globale Klimaveränderung durch, unter Anderem, Missernten oder der Anstieg des Meeresspiegel direkte soziale und ökonomische Folgen. 
+<p>
+(vgl. Schulz, 2020)
 
 ***
 
-Greenwashing
-
+### Greenwashing
+"bezeichnet den Versuch von Unternehmen, durch Marketing- und PR-Maßnahmen ein „grünes Image“ zu erlangen, ohne allerdings entsprechende Maßnahmen im Rahmen der Wertschöpfung zu implementieren. Bezog sich der Begriff ursprünglich auf eine suggerierte Umweltfreundlichkeit, findet dieser mittlerweile auch für suggerierte Unternehmensverantwortung Verwendung."(Lin-Hi, 2018) <p>
+Mögliche Dimensionen des Greenwashings: <br>
+* Irreführende Aufdrucke auf Packungen. Beispielsweise werden Bilder abgebildet welche Nachhaltigkeit suggerieren, allerdings nichts mit dem Produkt zutun haben. 
+* Selbst erfundene Siegel und Zertifikate welche seriös wirken.
+* Werbung mit Begriffen welche nicht rechtlich bindend definiert sind.<br> 
+_Beispiel: "regional", "klimafreundlich"_
+* Werbung mit Merkmalen, die zwar auf das Produkt zutreffen, häufig aber nur in kleinen Teilen ausgeprägt sind. Beispiel: Kleidungsgeschäft, welches mit Bio-Baumwolle wirbt, obwohl nur ein kleiner Anteil des Sortiments daraus hergestellt ist. 
+* Werbung mit Selbstverständlichkeiten. Hervorhebung von Merkmalen, welche sich als Nachhaltig lesen, deren Ausprägung allerdings gesetzlich vorgeschrieben ist oder für das Produkt selbstverständlich sind. <br>
+_Beispiel: Sprühdosen, welche als „FCKW-frei“ beworben werden, obwohl dieser Treibstoff seit 1991 gesetzlich verboten ist._ 
+* Werbung dass sich Firma für Nachhaltigkeit einsetzt, ein anderer Teil der Firma allerdings Lobbyismus gegen Regulationen, welche Nachhaltigkeit gewährleisten würden, betreibt. Ein weitere Ausprägung dessen wäre, das das Kerngeschäft der Firma auf eben diesen "bekämpften" Praktiken basiert.<br> _Beispiel: Humanitärer Einsatz von Nestlé_ 
+<p>
+(vgl. Witzel, 2019)
 
 ***
 
@@ -16,3 +37,12 @@ Nachhaltigkeitszertifikat
 
 
 Biosiegel
+
+
+
+***
+
+### Quellen: 
+Prof. Dr. Lin-Hi, Nick. "Greenwashing" im Gabler Wirtschaftslexikon erschienen 2018 im Springer Verlag <br>
+Witzel, Annika. 2019. “Darum ist Greenwashing ein Problem.” Quarks. https://www.quarks.de/umwelt/klimawandel/darum-ist-greenwashing-ein-problem/. <br>
+Schulz, Sven Christian. 2020 "Drei Säulen der Nachhaltigkeit: Ökologie, Wirtschaft und Soziales" Utopia. https://utopia.de/ratgeber/drei-saeulen-der-nachhaltigkeit-modell/
