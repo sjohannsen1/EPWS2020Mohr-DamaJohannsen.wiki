@@ -11,7 +11,7 @@
 |                 | Spezifikation des ersten technischen/architekturellen Proof-of-Concepts|30.11 | Markus
 |Audit 2          | Anforderungen entwickeln |14.12 | Sophia
 |                 | Weiterentwickelte Projektrisiken |14.12 | Sophia
-|                 | [Spezifikation der PoCs](EPWS2020Mohr-DamaJohannsen/Artefakte/WS2020_Johannsen_MohrDama_Proof of Concept02.pdf) |14.12 | Markus
+|                 | <a href="EPWS2020Mohr-DamaJohannsen/Artefakte/WS2020_Johannsen_MohrDama_Proof of Concept02.pdf"> Spezifikation der PoCs </a>| 14.12 | Markus
 |                 | Iteration Domänenmodell |14.12 | Sophia
 |                 | Überarbeitung Zielhierarchie |14.12 | Sophia
 |                 | Überarbeitung Projektvorhaben |14.12 | Sophia
