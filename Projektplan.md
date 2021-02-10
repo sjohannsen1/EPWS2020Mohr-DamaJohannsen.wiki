@@ -17,10 +17,17 @@
 |                 | Überarbeitung Projektvorhaben |14.12 | Sophia
 |                 | API Recherche |14.12 | Markus
 |                 | Überarbeitung Alleinstellungsmerkmal |14.12 | Markus
-|Audit 3          | Durchführung der PoCs
-|                 | Rapid Prototype 
-|                 | Iteration der Modelle
-|                 | Modellierung der Anwendungslogik
-
-
+|Audit 3          | Durchführung der PoCs | 11.01 | Sophia
+|                 | Rapid Prototype | 11.01 | Sophia
+|                 | Iteration der Modelle | 11.01 | Markus
+|                 | Modellierung der Anwendungslogik | 11.01 | Markus
+|Audit 4          | App für REST optimieren | 15.02 |Sophia
+|                 | User Story | 20.02| 
+|                 | kritische Bewertung des Ergebnis | 20.02|
+|                 | Glossar | 20.02 | Sophia Markus
+|                 | Datenbankmodell + REST Tabelle | 15.02 | Markus
+|                 | Datenbankmodell Erläuterung| 15.11 | Markus
+|                 | Datenbank erstellen |08.02 | Markus
+|                 | Vision des Projekts|15.02 | Sophia 
+|                 | Use-Case-Diagramme|30.11 | 
 
