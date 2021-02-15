@@ -22,12 +22,12 @@
 |                 | Iteration der Modelle | 11.01 | Markus
 |                 | Modellierung der Anwendungslogik | 11.01 | Markus
 |Audit 4          | App für REST optimieren | 15.02 |Sophia
-|                 | User Story | 20.02| 
-|                 | kritische Bewertung des Ergebnis | 20.02|
+|                 | User Story | 20.02| Sophia
+|                 | kritische Bewertung des Ergebnis | 20.02|Sophia Markus
 |                 | Glossar | 20.02 | Sophia Markus
 |                 | Datenbankmodell + REST Tabelle | 15.02 | Markus
 |                 | Datenbankmodell Erläuterung| 15.11 | Markus
 |                 | Datenbank erstellen |08.02 | Markus
 |                 | Vision des Projekts|15.02 | Sophia 
-|                 | Use-Case-Diagramme|30.11 | 
+|                 | Use-Case-Diagramme|17.02 | Markus
 
