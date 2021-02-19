@@ -34,7 +34,7 @@ Beim geschützten Anbau wird das Anbau Gut im Freiland mit einer Folie oder eine
 
 <br>  
 
-Das Einlagern von Obst und Gemüse kommt nur in Frage, wenn das Produkt nach dem Ernten nur langsam nachreift, oder die Reifung durch Lagetemperatur <br> sowie relative Luftfeuchtigkeit kontrollierbar ist. Außerdem ist der Entezeitpunkt entscheidend. Die Klimabelastung entsteht durch die Aufrechterhaltung bestimmter Umweltbedingungen in den Lagerräumen, sowie durch den vermehrten Transport der Güter.<br>
+Das Einlagern von Obst und Gemüse kommt nur in Frage, wenn das Produkt nach dem Ernten nur langsam nachreift, oder die Reifung durch Lagetemperatur <br> sowie relative Luftfeuchtigkeit kontrollierbar ist. Außerdem ist der Erntezeitpunkt entscheidend. Die Klimabelastung entsteht durch die Aufrechterhaltung bestimmter Umweltbedingungen in den Lagerräumen, sowie durch den vermehrten Transport der Güter.<br>
 <br>
 
 ### ungeheizte oder schwach geheizte Gewächshäuser
