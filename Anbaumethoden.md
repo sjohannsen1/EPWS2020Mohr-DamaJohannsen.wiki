@@ -57,3 +57,6 @@ Das un- oder schwachgeheizte Gewächshaus ist ein erweiterte Form des geschützt
 <br> 
 Bei frischem Gemüse oder frischem Obst außerhalb der Saison ist der Energiebedarf zur Energieerzeugung mit Hilfe von beheizten Gewächshäusern enorm.<br>  Mehr als 90% des Energieverbrauchs für beheizte Gewächshäuser in Deutschland wird nach wie vor durch Öl- und Erdgasheizung gedeckt. <br> 
 Der Energieverbrauch im Vergleich zum Freiland ist 10 bis 50 mal höher und die Klimaschädlichen Emissionen um das 5- bis 30-Fache. 
+<br>
+<br>
+<a href="https://www.geo.de/natur/nachhaltigkeit/21420-thma-geo-saisonkalender">Quelle: GEO</a>
