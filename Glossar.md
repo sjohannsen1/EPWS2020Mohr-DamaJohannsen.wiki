@@ -60,6 +60,10 @@ Es existieren weitere Siegel, deren Produkte "Bio" suggerieren, aber nicht als s
 
 ***
 
+
+
+
+
 ### Quellen: 
 Prof. Dr. Lin-Hi, Nick. "Greenwashing" im Gabler Wirtschaftslexikon erschienen 2018 im Springer Verlag https://wirtschaftslexikon.gabler.de/definition/greenwashing-51592/version-274753<br>
 Witzel, Annika. 2019. “Darum ist Greenwashing ein Problem.” Quarks. https://www.quarks.de/umwelt/klimawandel/darum-ist-greenwashing-ein-problem/. <br>
@@ -68,3 +72,4 @@ Dr. rer. pol. Schöbel, Enrico. "Lobbyismus" im Gabler Wirtschaftslexikon erschi
 Beder, Sharon. 'The decline of the Global Climate Coalition', Engineers Australia, Nov 2000, s. 41.<br>
 Merriam-Webster. „Astroturfing“, https://www.merriam-webster.com/dictionary/astroturfing <br>
 BUND. „Bio Siegel“, https://www.bund.net/massentierhaltung/haltungskennzeichnung/bio-siegel/
+
